@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/restaurants.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="main-header" style="background:url('https://source.unsplash.com/1600x600/?restaurant,food') center/cover no-repeat;">
+  <nav>
+    <div class="logo">🍴 Delicious Eats</div>
+    <div class="menu-toggle">☰</div>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hero-text">
+    <h1>Delicious Eats</h1>
+    <p>Fine dining & comfort food in one place</p>
+  </div>
+</header>
+
+<section id="menu">
+  <h2>Our Menu</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="/assets/images/pizza.png" alt="Pizza">
+      <i class="fas fa-pizza-slice"></i>
+      <h3>Pizzas</h3>
+      <p>Wood-fired pizzas with fresh, local ingredients.</p>
+    </div>
+    <div class="card">
+      <img src="/assets/images/wine.png" alt="Wine">
+      <i class="fas fa-wine-glass-alt"></i>
+      <h3>Wines</h3>
+      <p>Curated selection of red, white, and sparkling wines.</p>
+    </div>
+    <div class="card">
+      <img src="/assets/images/dessert.png" alt="Desserts">
+      <i class="fas fa-ice-cream"></i>
+      <h3>Desserts</h3>
+      <p>Homemade gelato, tiramisu, and other sweet delights.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Family-owned restaurant with 15 years of culinary tradition, bringing flavors to your table.</p>
+</section>
+
+<section id="contact">
+  <h2>Reserve a Table</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <textarea id="message" placeholder="Reservation Details" required></textarea>
+    <input type="text" id="website" name="website" style="display:none">
+    <button type="submit" class="btn-secondary">Book Now</button>
+  </form>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

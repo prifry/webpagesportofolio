@@ -1,0 +1,258 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  padding-top: 80px;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Hero / Header */
+.main-header {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 60vh;
+  color: #fff;
+  padding: 2rem;
+}
+.main-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+.main-header h1,
+.main-header p {
+  position: relative;
+  z-index: 2;
+}
+.main-header h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+}
+.main-header p {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  margin-top: 1rem;
+}
+
+/* Navbar */
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  z-index: 10;
+}
+nav .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+nav ul li a {
+  color: white;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+nav ul li a:hover,
+nav ul li a.active {
+  color: #ffd700;
+  font-weight: bold;
+}
+.menu-toggle {
+  display: block;
+  cursor: pointer;
+  font-size: 1.8rem;
+  color: white;
+}
+nav ul {
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+  background: rgba(0, 0, 0, 0.8);
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  padding: 1rem;
+  border-radius: 8px;
+}
+nav ul.active {
+  display: flex;
+}
+@media (min-width: 768px) {
+  .menu-toggle {
+    display: none;
+  }
+  nav ul {
+    display: flex !important;
+    position: static;
+    flex-direction: row;
+    background: transparent;
+    padding: 0;
+  }
+}
+
+/* Sections */
+section {
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+section h2 {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  margin-bottom: 1rem;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin: 2rem 0;
+  text-align: center;
+}
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+.card i {
+  font-size: 2rem;
+  color: #ffd700;
+  margin-bottom: 0.5rem;
+}
+.card h3 {
+  margin: 0.5rem 0;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+@media (min-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+form input,
+form textarea {
+  padding: 0.85rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+}
+form button {
+  padding: 0.85rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.2s;
+}
+form button:hover {
+  transform: scale(1.02);
+}
+
+/* Categories (Landing Page) */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+.category-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1.5rem;
+  font-size: 1.2rem;
+  text-align: center;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: bold;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+.lawyers {
+  background: linear-gradient(135deg, #1a2a49, #2e4057);
+  font-family: "Merriweather", serif;
+}
+.restaurants {
+  background: linear-gradient(135deg, #b22222, #ff6347);
+  font-family: "Playfair Display", serif;
+}
+.cleaners {
+  background: linear-gradient(135deg, #87cefa, #00bfff);
+  font-family: "Roboto", sans-serif;
+}
+.beauty {
+  background: linear-gradient(135deg, #f7cac9, #ffb6c1);
+  font-family: "Dancing Script", cursive;
+}
+.fitness {
+  background: linear-gradient(135deg, #ff3b30, #ff6347);
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Law Firm</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/lawyers.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="lawyers">
+
+<header class="main-header" style="background:url('https://source.unsplash.com/1600x600/?law,court') center/cover no-repeat;">
+  <nav>
+    <div class="logo">⚖️ LawFirm</div>
+    <div class="menu-toggle">☰</div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hero-text">
+    <h1>Law Firm</h1>
+    <p>Trusted Legal Advice for Your Needs</p>
+  </div>
+</header>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?law,books" alt="Corporate Law">
+      <i class="fas fa-balance-scale"></i>
+      <h3>Corporate Law</h3>
+      <p>Helping businesses with contracts, compliance, and disputes.</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?law,court" alt="Family Law">
+      <i class="fas fa-gavel"></i>
+      <h3>Family Law</h3>
+      <p>Compassionate guidance in divorce, custody, and adoption cases.</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?law,justice" alt="Criminal Defense">
+      <i class="fas fa-shield-alt"></i>
+      <h3>Criminal Defense</h3>
+      <p>Strong representation to protect your rights in court.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>With 25 years of experience, we’ve helped hundreds of clients achieve justice.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <textarea id="message" placeholder="Message" required></textarea>
+    <input type="text" id="website" name="website" style="display:none">
+    <button type="submit" class="btn-primary">Send Message</button>
+  </form>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

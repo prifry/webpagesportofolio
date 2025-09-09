@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Portfolio Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Playfair+Display:wght@400;700&family=Roboto:wght@400;700&family=Dancing+Script:wght@400;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/all-in-one.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="main-header" style="background:linear-gradient(135deg,#6a11cb,#2575fc);">
+  <nav>
+    <div class="logo">🌟 Portfolio Preview</div>
+    <div class="menu-toggle">☰</div>
+    <ul>
+      <li><a href="#lawyers">Lawyers</a></li>
+      <li><a href="#restaurants">Restaurants</a></li>
+      <li><a href="#cleaners">Cleaners</a></li>
+      <li><a href="#beauty">Beauty</a></li>
+      <li><a href="#fitness">Fitness</a></li>
+    </ul>
+  </nav>
+  <h1>All-in-One Portfolio Preview</h1>
+  <p>Explore 5 different business demos in one place</p>
+</header>
+
+<!-- Webpage Creation Process -->
+<section id="process">
+  <h2>How We Built These Pages</h2>
+  <div class="cards">
+    <div class="card" style="background:linear-gradient(135deg,#6a11cb,#2575fc); color:rgb(62, 177, 139); transition: transform 0.3s;">
+      <img src="https://source.unsplash.com/400x300/?coding,web" alt="Web Development Process" style="border-radius:12px; margin-bottom:1rem;">
+      <i class="fas fa-code" style="font-size:2rem; margin-bottom:0.5rem;"></i>
+      <h3>Step-by-Step Process</h3>
+      <p>We designed and developed each demo site using HTML, CSS, and JavaScript. The layouts are fully responsive and optimized for both desktop and mobile devices.</p>
+      <p>Icons, images placeholders, and cards were added to match each business type, and live previews are embedded so you can interact with each site directly.</p>
+      <p style="font-weight:bold;">Our goal: A clear, modern, and hands-on portfolio experience.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Embedded Previews for Each Webpage -->
+<section id="previews">
+  <h2 style="text-align:center;">Live Previews</h2>
+  
+  <div style="display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center;">
+    
+    <div style="flex: 1 1 400px; min-width: 320px; max-width: 600px;">
+      <h3 id="lawyers">Lawyers Webpage</h3>
+      <iframe src="lawyers.html" width="100%" height="400" style="border-radius:12px; border:1px solid #ccc;"></iframe>
+    </div>
+
+    <div style="flex: 1 1 400px; min-width: 320px; max-width: 600px;">
+      <h3 id="restaurants">Restaurants Webpage</h3>
+      <iframe src="restaurants.html" width="100%" height="400" style="border-radius:12px; border:1px solid #ccc;"></iframe>
+    </div>
+
+    <div style="flex: 1 1 400px; min-width: 320px; max-width: 600px;">
+      <h3 id="cleaners">Cleaners Webpage</h3>
+      <iframe src="cleaners.html" width="100%" height="400" style="border-radius:12px; border:1px solid #ccc;"></iframe>
+    </div>
+
+    <div style="flex: 1 1 400px; min-width: 320px; max-width: 600px;">
+      <h3 id="beauty">Beauty Webpage</h3>
+      <iframe src="beauty.html" width="100%" height="400" style="border-radius:12px; border:1px solid #ccc;"></iframe>
+    </div>
+
+    <div style="flex: 1 1 400px; min-width: 320px; max-width: 600px;">
+      <h3 id="fitness">Fitness Webpage</h3>
+      <iframe src="/fitness.html" width="100%" height="400" style="border-radius:12px; border:1px solid #ccc;"></iframe>
+    </div>
+
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+<script>
+// Smooth scroll for nav links
+
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('nav ul li a').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      const href = link.getAttribute('href');
+      if(href && href.startsWith('#')) {
+        const target = document.querySelector(href);
+        if(target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    });
+  });
+});
+</script>
+</body>
+</html>

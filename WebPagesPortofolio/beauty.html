@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Salon</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/beauty.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="main-header" style="background:url('https://source.unsplash.com/1600x600/?spa,beauty') center/cover no-repeat;">
+  <nav>
+    <div class="logo">💅 Beauty Bliss</div>
+    <div class="menu-toggle">☰</div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hero-text">
+    <h1>Beauty Bliss</h1>
+    <p>Elegant Care for Hair, Nails, and Skin</p>
+  </div>
+</header>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?haircut,salon" alt="Haircuts & Styling">
+      <i class="fas fa-cut"></i>
+      <h3>Haircuts & Styling</h3>
+      <p>Trendy cuts, colors, and treatments tailored to your look.</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?spa,relax" alt="Spa Treatments">
+      <i class="fas fa-spa"></i>
+      <h3>Spa Treatments</h3>
+      <p>Relax with facials, massages, and skin care treatments.</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?nails,manicure" alt="Nail Art">
+      <i class="fas fa-paint-brush"></i>
+      <h3>Nail Art</h3>
+      <p>Manicures, pedicures, and unique nail designs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Beauty Bliss has been providing elegant and professional beauty services for over 8 years.</p>
+</section>
+
+<section id="contact">
+  <h2>Book an Appointment</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <textarea id="message" placeholder="Service Request" required></textarea>
+    <input type="text" id="website" name="website" style="display:none">
+    <button type="submit" class="btn-primary">Book Now</button>
+  </form>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

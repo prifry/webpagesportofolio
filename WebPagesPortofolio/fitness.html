@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitness Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fitness.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="main-header" style="background:url('https://source.unsplash.com/1600x600/?gym,fitness') center/cover no-repeat;">
+  <nav>
+    <div class="logo">🏋️ FitLife</div>
+    <div class="menu-toggle">☰</div>
+    <ul>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <h1>FitLife Studio</h1>
+  <p>Train smarter, live stronger</p>
+</header>
+
+<section id="programs">
+  <h2>Our Programs</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?gym,weights" alt="Strength Training">
+      <i class="fas fa-dumbbell"></i>
+      <h3>Strength Training</h3>
+      <p>Build muscle with expert-led workouts and guidance.</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?yoga,fitness" alt="Yoga Classes">
+      <i class="fas fa-child"></i>
+      <h3>Yoga & Flexibility</h3>
+      <p>Stretch, relax, and improve balance with professional instructors.</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?cardio,training" alt="Cardio">
+      <i class="fas fa-running"></i>
+      <h3>Cardio Programs</h3>
+      <p>High-energy sessions to improve endurance and health.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>FitLife has helped thousands achieve fitness goals with expert trainers.</p>
+</section>
+
+<section id="contact">
+  <h2>Join Us</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <textarea id="message" placeholder="Message / Membership Details" required></textarea>
+    <input type="text" id="website" name="website" style="display:none">
+    <button type="submit" style="background:#FF3B30;color:#fff;">Sign Up</button>
+  </form>
+</section>
+
+ <script src="js/script.js"></script>
+</body>
+</html>

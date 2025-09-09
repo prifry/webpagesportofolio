@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cleaning Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/cleaners.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="main-header" style="background:url('https://source.unsplash.com/1600x600/?cleaning,house') center/cover no-repeat;">
+  <nav>
+    <div class="logo">🧹 SparkleClean</div>
+    <div class="menu-toggle">☰</div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hero-text">
+    <h1>SparkleClean</h1>
+    <p>Professional Cleaning for Homes & Offices</p>
+  </div>
+</header>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?home,clean" alt="Home Cleaning">
+      <i class="fas fa-home"></i>
+      <h3>Home Cleaning</h3>
+      <p>Thorough cleaning for kitchens, bathrooms, and living spaces.</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?office,clean" alt="Office Cleaning">
+      <i class="fas fa-building"></i>
+      <h3>Office Cleaning</h3>
+      <p>Flexible schedules for commercial spaces, keeping them spotless.</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?cleaning,tools" alt="Deep Cleaning">
+      <i class="fas fa-broom"></i>
+      <h3>Deep Cleaning</h3>
+      <p>Perfect for seasonal or move-in/move-out cleaning needs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>We provide professional cleaning services for over 10 years, ensuring spotless results.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <textarea id="message" placeholder="Message / Request" required></textarea>
+    <input type="text" id="website" name="website" style="display:none">
+    <button type="submit" class="btn-primary">Send Message</button>
+  </form>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
